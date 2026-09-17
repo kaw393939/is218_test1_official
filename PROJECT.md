@@ -1,6 +1,6 @@
 # IS 218 Calculator — Instructor Demonstration
 
-Author: Keith Williams (instructor demonstration)
+Author: kaw393939 (instructor demonstration)
 
 This is the completed reference on `demo-complete`. It demonstrates a reproducible
 Python calculator package with addition, subtraction, student-style tests, and CI.
